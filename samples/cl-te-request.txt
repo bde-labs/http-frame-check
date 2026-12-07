@@ -1,0 +1,10 @@
+POST /upload HTTP/1.1\r\n
+Host: example.test\r\n
+Content-Length: 30\r\n
+Transfer-Encoding: chunked\r\n
+\r\n
+0\r\n
+\r\n
+GET /admin HTTP/1.1\r\n
+X: y\r\n
+\r\n

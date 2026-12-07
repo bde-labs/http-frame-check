@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "http-frame-check"
+version = "0.1.0"
+description = "Offline RFC 9112 checker that finds where a saved HTTP/1.1 message ends and lists request-smuggling signals."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["http", "rfc9112", "request-smuggling", "chunked", "content-length", "transfer-encoding", "linter"]
+dependencies = []
+
+[project.scripts]
+http-frame-check = "http_frame_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/http-frame-check"
+Issues = "https://github.com/bde-labs/http-frame-check/issues"
+
+[tool.setuptools]
+packages = ["http_frame_check"]

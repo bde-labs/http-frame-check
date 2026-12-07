@@ -1,0 +1,7 @@
+GET /items HTTP/1.1\r\n
+Host: example.test\r\n
+Transfer-Encoding : chunked\r\n
+X-Note: first\r\n
+\tsecond\r\n
+X-Id: 1\rX-Role: admin\r\n
+\r\n
