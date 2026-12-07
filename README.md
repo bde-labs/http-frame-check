@@ -92,6 +92,8 @@ The first row covers five inputs (`+3`, `0x3`, ` 3`, `3 ` and a TAB before `3`);
 
 ## Contributing
 
+Report bugs at https://github.com/bde-labs/http-frame-check/issues. Ask questions and share ideas at https://github.com/bde-labs/http-frame-check/discussions.
+
 Issues, new made-up sample messages and pull requests are welcome.
 A good report names the input bytes, the RFC 9112 section, and the verdict you expected.
 Run `bash check` before you send a change; it needs only Python 3.9 or newer and no network.
